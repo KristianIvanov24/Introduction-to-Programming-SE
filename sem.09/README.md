@@ -58,13 +58,13 @@
 ```c++
 int arr[] = {1, 2, 3};
 int* ptr = arr;
-cout << ptr[0]; //1;
+cout << ptr[0]; // 1
 
-ptr++;
-cout << ptr[1]; //2;
+ptr++; // ptr points to arr[1]
+cout << ptr[1]; // 3 (equivalent to arr[2])
 
-ptr += 2;
-cout << ptr[0] << ' ' << *ptr; // 3 3
+ptr += 2; // ptr points one past the end of arr
+cout << ptr[0] << ' ' << *ptr; // Undefined behavior (invalid dereference)
 ```
 ![enter image description here](https://i.ibb.co/cDcX8st/Untitled-Diagram-drawio-3.png)
 
