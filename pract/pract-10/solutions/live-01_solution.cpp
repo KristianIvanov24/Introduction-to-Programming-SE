@@ -1,13 +1,16 @@
 #include <iostream>
 
-const int MAX_SIZE = 1024;
+const size_t MAX_STRING_SIZE = 1024;
 
 void removeChar(char* text, char toDelete)
 {
+    if (!text) // <=> text != nullptr
+        return;
+
     char* read = text;
     char* write = text;
 
-    while (*read != '\0')
+    while (*read) // <=> *read != '\0'
     {
         if (*read != toDelete)
         {
@@ -23,7 +26,7 @@ void removeChar(char* text, char toDelete)
 
 int main()
 {
-    char text[MAX_SIZE];
+    char text[MAX_STRING_SIZE];
     char toDelete;
 
     std::cin >> text >> toDelete;

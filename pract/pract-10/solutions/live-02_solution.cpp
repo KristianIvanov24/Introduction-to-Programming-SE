@@ -1,6 +1,6 @@
 #include <iostream>
 
-const int MAX_SIZE = 1024;
+const size_t MAX_SIZE = 1024;
 
 const char* findSubstring(const char* text, const char* pattern)
 {
